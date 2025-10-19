@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card</title>
+    <link rel="stylesheet" href="profilecard.css">
+</head>
+<body>
+   <article class="profile-card" data-testid="test-profile-card" >
+    <header class="profile-header">
+            <figure class="avatar-container">
+                <img src="Toyosi.jpg" alt="Profile picture of toyosi"
+                class="avatar"
+                     data-testid="test-user-avatar">
+                <figcaption class="avatar-caption">Profile photo</figcaption>
+            </figure>
+              <div class="profile-info">
+                <h2 class="name" data-testid="test-user-name">Yusuf Abdulqudus Omotoyosi</h2>
+                <p class="bio" data-testid="test-user-bio">
+                    An upcoming frontend developer. With passion for creating new things and solving problems
+                </p>
+                
+                <div class="time-container">
+                    <span class="time-label">Current time (ms):</span>
+                    <time class="current-time" data-testid="test-user-time"></time>
+                </div>
+            </div>
+        </header>
+        
+        <nav class="social-links" data-testid="test-user-social-links" aria-label="Social media profiles">
+            <ul>
+                <li>
+                    <a href="https://x.com/Westernspring12" 
+                       target="_blank" 
+                       rel="noopener noreferrer"
+                       data-testid="test-user-social-twitter">
+                        Twitter
+                    </a>
+                </li>
+                
+                <li>
+                    <a href="https://www.linkedin.com/in/abdulqudus-yusuf-160b30385/" 
+                       target="_blank" 
+                       rel="noopener noreferrer"
+                       data-testid="test-user-social-linkedin">
+                        LinkedIn
+                    </a>
+                </li>
+            </ul>
+        </nav>
+        
+        <section class="hobbies-section" aria-labelledby="hobbies-heading">
+            <h3 id="hobbies-heading">Hobbies</h3>
+            <ul class="hobbies-list" data-testid="test-user-hobbies">
+                <li>Watching movies</li>
+                <li>Playing football</li>
+                <li>Playing Fifa</li>
+                <li>Reading</li>
+            </ul>
+        </section>
+        
+        <section class="dislikes-section" aria-labelledby="dislikes-heading">
+            <h3 id="dislikes-heading">Dislikes</h3>
+            <ul class="dislikes-list" data-testid="test-user-dislikes">
+                <li>Loud noises</li>
+                <li>High grounds</li>
+                <li>Cold meal</li>
+            </ul>
+        </section>
+    </article>
+    
+    <script src="profilecard.js"></script>
+
+</body>
+</html>
